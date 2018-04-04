@@ -18,4 +18,4 @@
 # Tips
 1. Enable debug mode in "Config System" page to get detailed error information. 
 2. Some SMTP servers will block attachments with specific extensions. 
-   `SendFailedException message: 552-5.7.0 This message was blocked because its content presents a potential security issue. Please visit`
+   `SendFailedException message: This message was blocked because its content presents a potential security issue. Please visit`
